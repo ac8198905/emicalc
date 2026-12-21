@@ -1,0 +1,6 @@
+{
+  "name": "Loan EMI Calculator",
+  "description": "A clean, responsive Loan EMI Calculator in Indian Rupees (₹) with input validation, 0% interest handling, principal-vs-interest breakdown, and amortization schedule.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
